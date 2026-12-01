@@ -1,0 +1,16 @@
+{
+  "student": "Пожаров Даниил",
+  "age": 18,
+  "modules": [
+    "github",
+    "git",
+    "ssh",
+    "nginx"
+  ],
+  "deploy": {
+    "group": "ИР11-26-11",
+    "path": "ir11-26-11/pozharov",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-01T14:32:26.632Z"
+}

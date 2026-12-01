@@ -4,13 +4,16 @@
 
 body {
     margin: 0;
+    height: 100%;
     background-color: #1b1b1b;
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
 
 .resume {
-    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 60px);
     margin: 30px auto;
     background-color: #ffffff;
     box-shadow: 0 10px 30px #00000030;
@@ -47,6 +50,7 @@ body {
 
 .content {
     display: flex;
+    flex: 1 1 auto;
 }
 
 .left-content {
